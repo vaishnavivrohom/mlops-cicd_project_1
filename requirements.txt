@@ -1,6 +1,13 @@
+<<<<<<< HEAD
 pandas
 scikit-learn
 joblib
 pytest       #use to check model is working properly or not.
 flask
 gunicorn
+=======
+pandas
+scikit-learn
+joblib
+pytest       #use to check model is working properly or not.
+>>>>>>> eabb34a0856627b270eee574876c73914931ded1

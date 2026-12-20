@@ -7,8 +7,8 @@ app = Flask(__name__)
 model = joblib.load("model.pkl")
 
 @app.route('/')
-def hoome():
-    return "ML Prediction API os Running!"
+def home():
+    return "ML Prediction API is Running!"
 
 @app.route("/predict",methods = ["POST"])
 
