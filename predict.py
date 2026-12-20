@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import joblib
 import pandas as pd
 
@@ -9,15 +8,4 @@ new_data=pd.DataFrame({
 
 result=model.predict(new_data)
 print("predicted Marks:",result[0])
-=======
-import joblib
-import pandas as pd
 
-model = joblib.load("model.pkl")
-new_data=pd.DataFrame({
-    "hours" :[9]
-})
-
-result=model.predict(new_data)
-print("predicted Marks:",result[0])
->>>>>>> eabb34a0856627b270eee574876c73914931ded1
