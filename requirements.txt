@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+joblib
+pytest       #use to check model is working properly or not.
+flask
+gunicorn
